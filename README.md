@@ -1,3 +1,5 @@
+> Žákovský projekt třídy 1.EP, školní rok 2021/22, SPŠ Trutnov. Projekt se už neudržuje.
+
 # Dots of War
 
 Kombinace *tower-defense* a *dota* herních mechanismů. Vnikněte do základny protivníka a ubraňte svou!
